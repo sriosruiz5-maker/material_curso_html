@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        meter{
+            vertical-align: middle;
+            margin-right: auto;
+        }
+        
+    </style>
+    <!-- Etiqueta output -->
+    <form oninput="resultado.value=parseInt(a.value) + parseInt(b.value)">
+
+        <input type="number" id="a" value="0">
+        <input type="number" id="b" value="0">
+        <output name="resultado" for="a b">0</output>
+
+        <br><br>
+        <!-- Etiqueta progress -->
+        <label for="carga">Progreso de carga:</label>
+        <progress id="carga" value="70" max="100">70%</progress>
+
+        <br><br>
+        <!-- Etiqueta meter -->
+        <label for="disco">Uso de disco:</label>
+        <meter id="disco" value="0.6" min="0" max="1">60%</meter>
+        <br><br>
+    </form>
+    <div class="contenedor-horizontal">
+    <meter value="0.75" min="0" max="1">75%</meter>
+    <meter value="80" min="0" max="100" low="40" high="80" optimum="100">85 puntos</meter>
+    <meter value="250" min="0" max="500" optimum="300">250/500</meter>
+</div>
+<form action="">
+    <input    type="button"   value="Click me" onclick="msg()" />
+    <input type="checkbox" name="" id=""><label for="">futbol</label>
+
+    <input type="radio" name="" id="">blanco
+    <br>
+    <input type="date" name="" id=""><label for=""> fecha nacimiento</label>
+    <br>
+    <input type="datetime-local">
+    <br>
+    <input type="email"">
+    <br>
+    <input type="file" name="" id="">
+    <br>
+    <input type="file" hidden="" id="">
+    <br>
+    <input type="image" src="bart.jpeg" width="50px">
+    <br>
+    <input type="number">
+    <br>
+    <input type="range">
+    <br>
+    <input type="time">
+    <br>
+    <input type="reset">
